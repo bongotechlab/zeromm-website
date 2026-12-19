@@ -1,0 +1,416 @@
+import type { Project } from "@/types/content";
+import { photo } from "@/data/photography";
+
+/**
+ * Portfolio — FICTIONAL DEMONSTRATION PROJECTS.
+ * None of these are real completed client work. Names, clients, sizes and
+ * outcomes are invented to demonstrate the website. Replace before launch.
+ */
+export const projects: Project[] = [
+  {
+    slug: "solace-residence",
+    name: "The Solace Residence",
+    category: "Residential",
+    area: "Gulshan 2",
+    city: "Dhaka",
+    sizeSqft: 4200,
+    year: 2025,
+    summary: "A duplex penthouse slowed down with teak, lime plaster and filtered western light.",
+    intro:
+      "A family of five moving from a busy joint-family home wanted the opposite: quiet, privacy and one room where everyone could be together without the television on.",
+    brief:
+      "Turn a developer-finished duplex penthouse into a calm home for three generations, with a prayer room, a library wall and a kitchen that can cater for forty during Eid.",
+    overview: [
+      "The apartment arrived with glossy tiles, a false ceiling of shifting levels and a living room that faced straight into the afternoon sun. Our clients, a surgeon, an architect-turned-teacher and their three children, plus a grandmother who lives with them, wanted a home that felt settled from the day they moved in.",
+      "We removed almost everything the developer had installed and reorganised the lower level around a single long room that runs from the entrance to the terrace. Private rooms moved upstairs; the grandmother's suite stayed on the ground floor beside the garden terrace, with no steps between bed, bath and prayer room.",
+    ],
+    concept: [
+      "The idea was a house that dims itself. A deep teak screen runs the full width of the west façade, set 600 mm inside the glass so it can be opened for monsoon breezes and closed against the four o'clock glare.",
+      "Behind it, walls are finished in a warm lime plaster that softens daylight rather than reflecting it, and floors are honed Indian limestone that stays cool underfoot through April.",
+    ],
+    materials: [
+      { name: "Reclaimed Burmese teak", detail: "Screen, stair treads and library wall, oiled not lacquered" },
+      { name: "Lime plaster", detail: "Hand-trowelled in two warm tones, breathable in humid months" },
+      { name: "Honed Kota limestone", detail: "600 × 900 mm slabs laid with 1.5 mm joints" },
+      { name: "Unlacquered brass", detail: "Door pulls and light fittings, left to darken with use" },
+      { name: "Handloom jute", detail: "Wall panels in the family room for acoustic softness" },
+    ],
+    challenges: [
+      "The west-facing living room reached 34 °C on April afternoons even with air conditioning running.",
+      "The kitchen had to work as a quiet family kitchen most days and a catering kitchen during Eid and weddings.",
+      "The grandmother needed step-free access, wide doorways and a bathroom she could use independently.",
+    ],
+    solutions: [
+      "An operable teak screen inside the glass line cuts direct sun while keeping the view, and lets the room cross-ventilate when the weather turns.",
+      "A two-part kitchen: a calm show kitchen in teak and stone facing the family room, and a hard-wearing working kitchen behind a pocket door for helpers and big occasions.",
+      "A ground-floor suite with 1,000 mm clear doorways, a level-access wet room and grab rails designed into the joinery so they read as furniture.",
+    ],
+    signatureDimension: { label: "Screen offset from glazing", value: "600 mm" },
+    scope: ["Space planning", "Interior architecture", "Lighting design", "Custom joinery", "Turnkey execution"],
+    durationWeeks: 26,
+    cover: photo("solaceCover"),
+    gallery: [photo("solaceLiving"), photo("solaceDetail"), photo("solaceBedroom"), photo("solaceBath")],
+    pullQuote: "A house that dims itself in the afternoon and opens itself to the rain.",
+    featured: true,
+    isSample: true,
+  },
+  {
+    slug: "atria-apartment",
+    name: "The Atria Apartment",
+    category: "Residential",
+    area: "Banani",
+    city: "Dhaka",
+    sizeSqft: 2650,
+    year: 2024,
+    summary: "A compact apartment opened up around a single oak-lined spine of storage.",
+    intro:
+      "A young couple who both work from home asked for an apartment that could hold two desks, a growing book collection and visiting parents, without feeling full.",
+    brief:
+      "Make a three-bedroom Banani apartment feel generous for a couple who host often, with two quiet workspaces and a guest room that is not a storeroom.",
+    overview: [
+      "Like many mid-2000s Banani apartments, Atria was divided into small rooms off a dark corridor. We kept the structure but removed two non-load-bearing walls to bring daylight from the south balcony deep into the plan.",
+      "The corridor became a library: a 9-metre run of white oak joinery holding books, coats, a printer, a pantry and a fold-down guest desk, with sliding panels that make it disappear when needed.",
+    ],
+    concept: [
+      "One spine, everything else empty. By concentrating storage into a single wall of joinery, every other room could be kept almost bare: a table, a sofa, a bed, a rug.",
+      "The palette is deliberately pale, oak, chalk-white plaster and grey terrazzo, so the couple's art and books provide the colour.",
+    ],
+    materials: [
+      { name: "White oak veneer", detail: "On marine plywood, matt oil finish, grain matched across doors" },
+      { name: "Cast terrazzo", detail: "Grey with white marble chips, poured on site" },
+      { name: "Chalk-white plaster", detail: "Mineral paint over skim coat" },
+      { name: "Blackened steel", detail: "Shelf brackets and a slim stair to the loft bed" },
+    ],
+    challenges: [
+      "Two people working from home on video calls needed acoustic separation in a small plan.",
+      "Low ceilings of 2,750 mm limited lighting options and made the corridor feel tunnel-like.",
+    ],
+    solutions: [
+      "A glazed study with a solid oak door and acoustic lining sits at the end of the spine; the second desk folds out of the joinery in the living room.",
+      "Linear lights recessed into the top of the joinery wash the ceiling, making it read higher than it is.",
+    ],
+    signatureDimension: { label: "Length of the library spine", value: "9,120 mm" },
+    scope: ["Space planning", "Custom joinery", "Lighting design", "Design-only with site supervision"],
+    durationWeeks: 16,
+    cover: photo("atriaCover"),
+    gallery: [photo("atriaDining"), photo("atriaKitchen"), photo("atriaBedroom")],
+    pullQuote: "One wall works very hard so the rest of the home can rest.",
+    featured: true,
+    isSample: true,
+  },
+  {
+    slug: "oak-house",
+    name: "The Oak House",
+    category: "Residential",
+    area: "Dhanmondi",
+    city: "Dhaka",
+    sizeSqft: 3400,
+    year: 2023,
+    summary: "A 1990s family home renovated around a new oak kitchen and an old mango tree.",
+    intro:
+      "Three siblings inherited their parents' Dhanmondi apartment and wanted to update it for one of their families without erasing thirty years of memories.",
+    brief:
+      "Renovate a 1990s apartment for a family of four, keeping the parents' original rosewood furniture and the view of the mango tree in the courtyard.",
+    overview: [
+      "The apartment had good bones: high ceilings, thick brick walls and windows on three sides. What it lacked was a kitchen that suited modern life and bathrooms that did not leak.",
+      "We relocated the kitchen to the brightest corner, overlooking the mango tree, and opened it to the dining room. The original rosewood dining table and almirah were restored in our workshop and given new places of honour.",
+    ],
+    concept: [
+      "Old and new should be easy to tell apart. New work is in pale European oak and off-white, with simple flush details; inherited furniture in dark rosewood stands against it like objects in a gallery.",
+    ],
+    materials: [
+      { name: "European oak", detail: "Kitchen cabinetry and window seats, lightly whitened oil" },
+      { name: "Restored rosewood", detail: "Original family furniture, French-polished by hand" },
+      { name: "Mosaic tile", detail: "Bathroom floors in a 1990s-inspired pattern, made in Bangladesh" },
+      { name: "Lime-washed brick", detail: "Exposed in the dining room after removing plaster" },
+    ],
+    challenges: [
+      "Thirty years of plumbing and wiring needed full replacement without damaging original terrazzo floors in the living rooms.",
+      "Family members had strong, sometimes different, feelings about what should stay.",
+    ],
+    solutions: [
+      "New services were routed through a dropped ceiling only in corridors and bathrooms, leaving the main rooms' terrazzo and high ceilings untouched.",
+      "We catalogued every piece of furniture with the family in the first week and agreed together what to restore, rehome or retire before design began.",
+    ],
+    signatureDimension: { label: "Original ceiling height kept", value: "3,350 mm" },
+    scope: ["Renovation", "Kitchen design", "Furniture restoration", "Turnkey execution"],
+    durationWeeks: 20,
+    cover: photo("oakCover"),
+    gallery: [photo("oakKitchen"), photo("oakDining"), photo("oakDetail")],
+    pullQuote: "New work in pale oak; old furniture in rosewood, like objects in a gallery.",
+    featured: true,
+    isSample: true,
+  },
+  {
+    slug: "form-office",
+    name: "The Form Office",
+    category: "Office",
+    area: "Tejgaon",
+    city: "Dhaka",
+    sizeSqft: 9800,
+    year: 2024,
+    summary: "A creative agency's headquarters on a former garment-factory floor.",
+    intro:
+      "A 70-person branding agency moving out of three rented apartments wanted one floor that felt like a studio, not a corporate office.",
+    brief:
+      "Fit out an industrial floor in Tejgaon for a growing creative agency: open studio, client presentation room, quiet focus rooms and a canteen that staff would actually want to eat in.",
+    overview: [
+      "The floor had 4.2-metre ceilings, a concrete frame and a long row of steel windows facing north, the ideal light for designers' screens. We kept all of it visible.",
+      "Workstations run in long rows parallel to the windows. A central volume clad in perforated plywood contains meeting rooms, phone booths and storage, and absorbs the noise of a busy floor.",
+    ],
+    concept: [
+      "Raw shell, refined inserts. The building stays honest and industrial; everything new is a crafted piece of furniture placed inside it.",
+    ],
+    materials: [
+      { name: "Exposed concrete", detail: "Cleaned and sealed columns and soffit" },
+      { name: "Perforated birch plywood", detail: "Acoustic cladding to the central volume" },
+      { name: "Epoxy-sealed screed", detail: "Warm grey, continuous across the floor" },
+      { name: "Powder-coated steel", detail: "Desks, shelving and handrails in charcoal" },
+    ],
+    challenges: [
+      "The open floor was acoustically harsh, with reverberation that made calls difficult.",
+      "The agency was still growing and could not predict its headcount two years ahead.",
+    ],
+    solutions: [
+      "Perforated plywood with mineral wool behind, felt baffles over desks and a soft canteen floor brought reverberation time down to a comfortable level for calls.",
+      "Desks were designed on a 1,600 mm module with power from overhead tracks, so rows can be extended or re-arranged without new floor boxes.",
+    ],
+    signatureDimension: { label: "Desk module", value: "1,600 mm" },
+    scope: ["Workplace strategy", "Interior architecture", "Acoustic design", "Furniture design", "Turnkey execution"],
+    durationWeeks: 18,
+    cover: photo("formCover"),
+    gallery: [photo("formStudio"), photo("formMeeting"), photo("formLounge")],
+    pullQuote: "Raw shell, refined inserts.",
+    featured: true,
+    isSample: true,
+  },
+  {
+    slug: "sienna-cafe",
+    name: "The Sienna Café",
+    category: "Hospitality",
+    area: "Uttara Sector 7",
+    city: "Dhaka",
+    sizeSqft: 1850,
+    year: 2024,
+    summary: "A neighbourhood café in terracotta, cane and morning light.",
+    intro:
+      "Two friends opening their first specialty coffee shop wanted a room that felt local rather than imported, and that worked for laptops in the morning and families in the evening.",
+    brief:
+      "Design a 50-cover café on a busy Uttara corner, with a strong street presence, a visible brew bar and a budget that left room for a good espresso machine.",
+    overview: [
+      "The unit was a deep, narrow ground-floor shop with a single glass frontage. We pulled the brew bar to the front, so the theatre of coffee is visible from the street, and placed the quieter seating at the back under a new skylight.",
+      "Seating is a mix of long benches, a communal table and a few low armchairs, so the room looks lively with ten people and still comfortable with fifty.",
+    ],
+    concept: [
+      "The colour of a clay pot after rain. Terracotta tiles made in Bangladesh cover the bar and floor; cane and mango-wood furniture was made by workshops in Jashore and Dhaka.",
+    ],
+    materials: [
+      { name: "Handmade terracotta tile", detail: "Bar front and floor, locally fired" },
+      { name: "Natural cane", detail: "Chair backs and pendant shades" },
+      { name: "Mango wood", detail: "Tables and the communal bench, oiled" },
+      { name: "Lime plaster", detail: "Warm sienna tone, hand-finished" },
+    ],
+    challenges: ["The deep, narrow plan was dark at the back.", "The budget for fit-out was tight for a first business."],
+    solutions: [
+      "A new rooflight and pale plaster at the back draw people inward; mirrors were avoided in favour of natural light.",
+      "We prioritised money where customers touch and see: the bar, tables and lighting. Back-of-house used standard, durable finishes.",
+    ],
+    signatureDimension: { label: "Brew bar length", value: "5,400 mm" },
+    scope: ["Brand-led interior", "Furniture sourcing", "Lighting", "Turnkey execution"],
+    durationWeeks: 10,
+    cover: photo("siennaCover"),
+    gallery: [photo("siennaBar"), photo("siennaSeating"), photo("siennaDetail")],
+    pullQuote: "The colour of a clay pot after rain.",
+    featured: true,
+    isSample: true,
+  },
+  {
+    slug: "atelier-showroom",
+    name: "The Atelier Showroom",
+    category: "Retail",
+    area: "Bashundhara R/A",
+    city: "Dhaka",
+    sizeSqft: 3100,
+    year: 2025,
+    summary: "A bespoke tailoring showroom where fabric, not fixtures, does the selling.",
+    intro:
+      "A family-run tailoring house wanted to move its clients from a cramped fitting room into a showroom that felt as considered as a hand-finished jacket.",
+    brief:
+      "Create a flagship showroom with private fitting suites, a fabric library of over 2,000 swatches and a lounge for clients and their families.",
+    overview: [
+      "We divided the showroom into three zones of increasing privacy: a gallery of finished garments at the entrance, a fabric library in the middle, and fitting suites at the back with their own seating for family members.",
+      "Display is restrained. Garments hang on solid walnut rails from the ceiling, lit from above with high colour-rendering lights so fabrics look the same in the store as they will in daylight.",
+    ],
+    concept: [
+      "A tailor's workroom, elevated. Pattern tables, chalk, measuring tape and bolts of cloth inspired the design: long walnut tables, linen-lined walls and drawers sized exactly to folded fabric.",
+    ],
+    materials: [
+      { name: "American walnut", detail: "Hanging rails, pattern tables and fabric drawers" },
+      { name: "Linen wall fabric", detail: "Fitting suites, for softness and acoustic privacy" },
+      { name: "Travertine", detail: "Unfilled, honed, for the entrance gallery floor" },
+      { name: "High-CRI lighting", detail: "CRI 97 tracks so cloth colours read true" },
+    ],
+    challenges: [
+      "Thousands of swatches needed to be visible yet tidy.",
+      "Clients often arrive with family members, and fitting suites felt cramped.",
+    ],
+    solutions: [
+      "Shallow walnut drawers, each sized to one fabric book, slide out from a library wall to show a full range in seconds.",
+      "Each fitting suite has a three-way mirror, a curtained changing area and a small lounge for two guests.",
+    ],
+    signatureDimension: { label: "Fabric drawer depth", value: "420 mm" },
+    scope: ["Retail strategy", "Interior architecture", "Display joinery", "Lighting design", "Turnkey execution"],
+    durationWeeks: 14,
+    cover: photo("atelierCover"),
+    gallery: [photo("atelierRail"), photo("atelierLounge"), photo("atelierDetail")],
+    pullQuote: "Display is restrained so that the cloth does the talking.",
+    featured: true,
+    isSample: true,
+  },
+  {
+    slug: "nadi-house",
+    name: "Nadi House",
+    category: "Residential",
+    area: "Khulshi",
+    city: "Chattogram",
+    sizeSqft: 3800,
+    year: 2023,
+    summary: "A hillside apartment in Chattogram oriented to the breeze and the green.",
+    intro:
+      "A retired shipping executive and his wife wanted a home that made the most of Khulshi's hills, sea breezes and heavy monsoon.",
+    brief:
+      "Design a calm, low-maintenance apartment for a retired couple, with space for visiting grandchildren and a verandah to sit out the rain.",
+    overview: [
+      "The apartment sits on the upper floors of a low-rise building on a slope, with views over trees on two sides. We organised the plan around a deep verandah that runs the length of the living spaces.",
+      "Doors fold back fully so living room and verandah become one space for most of the year. Fans, not air conditioning, do the work on most days.",
+    ],
+    concept: [
+      "A house that breathes. Cross-ventilation, deep shade and materials that tolerate humidity, with nothing that needs polishing.",
+    ],
+    materials: [
+      { name: "Gamari timber", detail: "Louvred shutters and verandah furniture" },
+      { name: "Clay tile", detail: "Verandah floor, cool and slip-resistant" },
+      { name: "Lime-washed walls", detail: "Breathable and easy to refresh" },
+      { name: "Woven bamboo", detail: "Ceiling panels in the verandah" },
+    ],
+    challenges: ["High humidity and salt air corroded metal fittings and spoiled previous finishes."],
+    solutions: [
+      "Stainless and brass hardware only, breathable mineral finishes and timber treated for humidity, with drainage details at every door threshold.",
+    ],
+    signatureDimension: { label: "Verandah depth", value: "3,000 mm" },
+    scope: ["Interior architecture", "Climate-responsive design", "Furniture design", "Turnkey execution"],
+    durationWeeks: 22,
+    cover: photo("nadiCover"),
+    gallery: [photo("nadiLiving"), photo("nadiBedroom"), photo("nadiDetail")],
+    pullQuote: "Fans, not air conditioning, do the work most days.",
+    isSample: true,
+  },
+  {
+    slug: "saltgrain-kitchen",
+    name: "Saltgrain Kitchen",
+    category: "Hospitality",
+    area: "Nasirabad",
+    city: "Chattogram",
+    sizeSqft: 3600,
+    year: 2025,
+    summary: "A seafood restaurant with an open kitchen, warm timber and the colours of the Karnaphuli.",
+    intro:
+      "A chef returning to Chattogram after a decade abroad wanted a restaurant that celebrated local fish and felt like a generous family dining room.",
+    brief:
+      "Design a 90-cover restaurant with an open kitchen, a private dining room for family events and a bar for walk-ins.",
+    overview: [
+      "The open kitchen runs along one wall, with a chef's counter of eight seats where diners can watch the grill. The main dining room is divided by low timber screens into areas for couples, families and larger groups.",
+      "A private dining room for twenty-two seats behind sliding timber doors, with its own service access so family celebrations do not interrupt the main floor.",
+    ],
+    concept: [
+      "River at dusk: deep blue-grey walls, warm brass and timber, and low pools of light over each table.",
+    ],
+    materials: [
+      { name: "Smoked oak", detail: "Screens, tables and the chef's counter" },
+      { name: "Blue-grey plaster", detail: "Textured walls in the dining room" },
+      { name: "Brushed brass", detail: "Bar top edge and pendant lights" },
+      { name: "Terrazzo", detail: "Floor with river-stone aggregate" },
+    ],
+    challenges: ["Kitchen heat and smell in an open plan.", "Large family groups next to couples wanting quiet."],
+    solutions: [
+      "A high-capacity extraction canopy designed with the kitchen consultant, plus positive pressure in the dining room.",
+      "Low screens and acoustic ceilings zone the room without walls.",
+    ],
+    signatureDimension: { label: "Chef's counter height", value: "1,050 mm" },
+    scope: ["Hospitality design", "Kitchen coordination", "Lighting", "Turnkey execution"],
+    durationWeeks: 16,
+    cover: photo("saltgrainCover"),
+    gallery: [photo("saltgrainDining"), photo("saltgrainBar")],
+    pullQuote: "Low pools of light over each table, and the grill always in view.",
+    isSample: true,
+  },
+  {
+    slug: "ledger-lounge",
+    name: "The Ledger Lounge",
+    category: "Commercial",
+    area: "Gulshan Avenue",
+    city: "Dhaka",
+    sizeSqft: 2900,
+    year: 2025,
+    summary: "A private client lounge for a financial advisory firm, discreet as a good suit.",
+    intro:
+      "A wealth advisory firm wanted a client floor that felt more like a private library than a bank branch.",
+    brief:
+      "Create a reception, two client meeting rooms and a lounge that convey trust and privacy, with full acoustic separation and secure document storage.",
+    overview: [
+      "Clients arrive into a quiet reception with no counter, just a desk and two armchairs. Meeting rooms are lined in timber and fabric so conversations stay private.",
+      "Storage for documents is built into the walls behind full-height timber panels with concealed locks.",
+    ],
+    concept: ["A private library. Walnut, leather and wool, low light and nothing that shines."],
+    materials: [
+      { name: "Walnut panelling", detail: "Meeting rooms and reception" },
+      { name: "Wool carpet", detail: "Undyed, for acoustics and warmth" },
+      { name: "Leather", detail: "Desk tops and chair upholstery" },
+      { name: "Bronze", detail: "Door hardware and reading lights" },
+    ],
+    challenges: ["Acoustic privacy between adjacent meeting rooms."],
+    solutions: ["Double-stud walls with acoustic insulation, solid-core doors with seals and fabric-wrapped panels inside each room."],
+    signatureDimension: { label: "Panel module", value: "600 mm" },
+    scope: ["Interior architecture", "Acoustic design", "Joinery", "Turnkey execution"],
+    durationWeeks: 12,
+    cover: photo("ledgerCover"),
+    gallery: [photo("ledgerMeeting"), photo("ledgerDetail")],
+    pullQuote: "Nothing that shines, everything that lasts.",
+    isSample: true,
+  },
+  {
+    slug: "riverline-sales-gallery",
+    name: "Riverline Sales Gallery",
+    category: "Commercial",
+    area: "Purbachal",
+    city: "Dhaka",
+    sizeSqft: 4500,
+    year: 2025,
+    summary: "A developer's sales gallery and show apartment that sells the life, not the floor plan.",
+    intro:
+      "A residential developer launching a riverside tower wanted buyers to experience the finished homes years before completion.",
+    brief:
+      "Design a sales gallery with a full-scale show apartment, a model room and private meeting spaces, built quickly and partly reusable after the sales period.",
+    overview: [
+      "Visitors move from a model room with a scale model of the tower, through a material library showing the real specification, into a fully furnished three-bedroom show apartment.",
+      "The show apartment uses exactly the specification buyers will receive, so there are no surprises at handover.",
+    ],
+    concept: ["Honesty sells. Every finish in the show apartment is the real one, labelled and touchable."],
+    materials: [
+      { name: "Engineered oak flooring", detail: "As specified for the apartments" },
+      { name: "Quartz worktops", detail: "Real specification, labelled" },
+      { name: "Modular timber walls", detail: "Demountable and reusable after the sales period" },
+    ],
+    challenges: ["A twelve-week deadline before the launch event."],
+    solutions: [
+      "Modular joinery prefabricated in our workshop and installed in ten days, while site works ran in parallel.",
+    ],
+    signatureDimension: { label: "Build programme", value: "12 weeks" },
+    scope: ["Developer services", "Show apartment", "Exhibition design", "Turnkey execution"],
+    durationWeeks: 12,
+    cover: photo("riverlineCover"),
+    gallery: [photo("riverlineShow"), photo("riverlineKitchen")],
+    pullQuote: "Every finish in the show apartment is the real one.",
+    isSample: true,
+  },
+];
