@@ -16,6 +16,8 @@ const nextConfig: NextConfig = {
     formats: ["image/avif", "image/webp"],
     qualities: [70, 80],
   },
+  // Exposed to the client so plain public-folder paths (e.g. next/image src) can be prefixed.
+  env: { NEXT_PUBLIC_BASE_PATH: process.env.NEXT_BASE_PATH ?? "" },
   poweredByHeader: false,
   turbopack: {
     rules: {

@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { withBasePath } from "@/lib/basePath";
 import { useState } from "react";
 import type { Photo as PhotoData } from "@/types/content";
 
@@ -41,7 +42,7 @@ export function Photo({ photo, sizes, className = "", imgClassName = "", preload
         </div>
       ) : (
         <Image
-          src={photo.src}
+          src={withBasePath(photo.src)}
           alt={alt ?? photo.alt}
           fill
           sizes={sizes}

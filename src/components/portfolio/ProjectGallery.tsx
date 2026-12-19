@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { withBasePath } from "@/lib/basePath";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import type { Photo as PhotoData } from "@/types/content";
@@ -100,7 +101,7 @@ export function ProjectGallery({ photos, title }: { photos: PhotoData[]; title: 
               </button>
             </div>
             <div className="relative mx-(--gutter) flex-1">
-              <Image key={current.src} src={current.src} alt={current.alt} fill sizes="100vw" quality={80} loading="eager" className="anim-rise object-contain" />
+              <Image key={current.src} src={withBasePath(current.src)} alt={current.alt} fill sizes="100vw" quality={80} loading="eager" className="anim-rise object-contain" />
             </div>
             <div className="shell flex h-20 shrink-0 items-center justify-between gap-6">
               <button type="button" onClick={() => step(-1)} className="grid size-11 place-items-center" aria-label="Previous image">
